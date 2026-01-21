@@ -1,0 +1,3 @@
+Hello, my name is Naomi Joa.
+This is Task 3 of my C# lab.
+This file is being read from a text file using C#.

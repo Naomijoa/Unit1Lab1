@@ -1,0 +1,14 @@
+/Users/naomijoa/Unit1Lab1/HelloCSharp/bin/Debug/net10.0/HelloCSharp
+/Users/naomijoa/Unit1Lab1/HelloCSharp/bin/Debug/net10.0/HelloCSharp.deps.json
+/Users/naomijoa/Unit1Lab1/HelloCSharp/bin/Debug/net10.0/HelloCSharp.runtimeconfig.json
+/Users/naomijoa/Unit1Lab1/HelloCSharp/bin/Debug/net10.0/HelloCSharp.dll
+/Users/naomijoa/Unit1Lab1/HelloCSharp/bin/Debug/net10.0/HelloCSharp.pdb
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.AssemblyInfoInputs.cache
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.AssemblyInfo.cs
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.csproj.CoreCompileInputs.cache
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.dll
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/refint/HelloCSharp.dll
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.pdb
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/HelloCSharp.genruntimeconfig.cache
+/Users/naomijoa/Unit1Lab1/HelloCSharp/obj/Debug/net10.0/ref/HelloCSharp.dll
